@@ -4,7 +4,7 @@ Hi 👋 My name is Chinenye Oguadinma
 Data Analyst and Data Designer
 --------------------------------
 
-I am Chinenye Oguadinma, a passionate data professionL and designer from Nigeria. I am committed to harnessing the power of data and artificial intelligence to advocate for Sustainable Development Goals and address complex business issues. My diverse engineering and business administration/analytics background gives me a unique perspective. With international experience gained from working at prestigious organizations such as the United Nations and Enactus, I bring knowledge and skills.
+I am Chinenye Oguadinma, a passionate data professional and designer from Nigeria. I am committed to harnessing data and artificial intelligence to advance the Sustainable Development Goals and address complex business challenges. My diverse engineering and business administration/analytics background gives me a unique perspective. With international experience at prestigious organizations such as the United Nations and Enactus, I bring relevant knowledge and skills.
 
 * 🌍  I'm based in Nigeria.
 * ✉️  You can contact me at [chineyoguadinma@gmail.com](mailto:chineyoguadinma@gmail.com)
